@@ -232,6 +232,10 @@ Dataset → Retrieval Evaluation → Generation Evaluation → Human Evaluation
 
 ## Evaluation & Benchmarks
 
+* **[AICC Bench](https://arxiv.org/abs/2612.30293)** (2026)
+
+  > Evaluates whether a spoken follow-up needs another search and whether the caller hears a correct answer in time.
+
 * **[BEIR Benchmark](https://arxiv.org/abs/2104.08663)**
 
   > Benchmark for retrieval evaluation.
