@@ -240,6 +240,10 @@ Dataset → Retrieval Evaluation → Generation Evaluation → Human Evaluation
 
   > Methods to evaluate RAG systems.
 
+* **[Document grounding for AI assistants](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/cohere-document-grounding)** (2026)
+
+  > Synthetic evaluation of whether refund-policy answers are supported by the supplied passage, with fixtures and replay instructions.
+
 ## Tools & Frameworks
 
 * [LangChain](https://github.com/langchain-ai/langchain)
